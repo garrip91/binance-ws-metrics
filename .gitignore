@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+ella_venv/
+.idea/
+.vscode/
+*.log
+dockers_clean.sh
+pycaches_clean.sh
+tree.txt
